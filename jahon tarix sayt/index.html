@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jahon Tarixi | Hindiston va Xitoy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <h2>Jahon Tarixi Yuklanmoqda...</h2>
+    <div class="loading-bar"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="navbar">
+      <h1 class="logo">📜 JahonTarixi</h1>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#india">Hindiston</a></li>
+        <li><a href="#china">Xitoy</a></li>
+        <li><a href="#timeline">Tarixiy yo‘l</a></li>
+        <li><a href="#quiz">Test</a></li>
+      </ul>
+
+      <div class="menu-btn" id="menuBtn">☰</div>
+    </nav>
+
+    <div class="hero" id="home">
+      <div class="hero-text">
+        <h2>Hindiston va Xitoy sivilizatsiyalari</h2>
+        <p>
+          Jahon tarixining eng qadimiy va buyuk sivilizatsiyalari haqida
+          zamonaviy, tushunarli va qiziqarli sayt.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#india" class="btn">Hindistonni o‘rganish</a>
+          <a href="#china" class="btn btn2">Xitoyni o‘rganish</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>📌 Qiziqarli fakt</h3>
+        <p id="factText">Fakt yuklanmoqda...</p>
+        <button class="fact-btn" onclick="generateFact()">Yana fakt 🔥</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- INDIA SECTION -->
+    <section class="section" id="india">
+      <h2 class="section-title">🇮🇳 Qadimgi Hindiston</h2>
+      <p class="section-desc">
+        Hindiston sivilizatsiyasi qadimiy Ind daryosi vodiysida paydo bo‘lib, insoniyat tarixiga ulkan ta’sir ko‘rsatgan.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🏛 Ind vodiysi sivilizatsiyasi</h3>
+          <p>
+            Miloddan avvalgi 2600–1900 yillarda Harappa va Mohenjo-Daro shaharlari rivojlangan.
+            Ular rejalashtirilgan shaharsozlik va kanalizatsiya tizimiga ega bo‘lgan.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>📖 Vedalar va din</h3>
+          <p>
+            Hindistonda Vedalar yozilgan bo‘lib, ular hinduizmning asosini tashkil qiladi.
+            Keyinchalik buddizm va jaynizm ham aynan shu hududda paydo bo‘lgan.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>👑 Mauriya imperiyasi</h3>
+          <p>
+            Chandragupta Mauriya tomonidan asos solingan. Ashoka hukmronligi davrida buddizm keng tarqalgan.
+          </p>
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <h3>⭐ Hindistonning tarixdagi ahamiyati</h3>
+        <ul>
+          <li>0 soni va matematika rivojlanishi</li>
+          <li>Ayurveda tibbiyoti</li>
+          <li>Buddizm va hinduizmning shakllanishi</li>
+          <li>Buyuk savdo yo‘llari orqali dunyoga ta’sir</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CHINA SECTION -->
+    <section class="section dark" id="china">
+      <h2 class="section-title">🇨🇳 Qadimgi Xitoy</h2>
+      <p class="section-desc">
+        Xitoy sivilizatsiyasi miloddan avvalgi ming yilliklarda Sariq daryo vodiysida paydo bo‘lib, dunyodagi eng qadimiy madaniyatlardan biridir.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🏯 Shan va Chjou sulolalari</h3>
+          <p>
+            Shan sulolasi bronza davri madaniyatini rivojlantirdi. Chjou sulolasi esa davlat boshqaruvi va falsafani kuchaytirdi.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>🧠 Konfutsiy va falsafa</h3>
+          <p>
+            Konfutsiy ta’limoti jamiyatni tartib, axloq va hurmat asosida boshqarish g‘oyasini ilgari surdi.
+            Bu Xitoy madaniyatining asosiy ustuniga aylandi.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>🧱 Buyuk Xitoy devori</h3>
+          <p>
+            Qin sulolasi davrida dushman hujumlaridan himoya uchun Buyuk devor qurilishi boshlangan.
+            Bu insoniyat tarixidagi eng ulkan qurilishlardan biridir.
+          </p>
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <h3>⭐ Xitoyning tarixdagi yutuqlari</h3>
+        <ul>
+          <li>Qog‘oz va bosma texnologiyasi</li>
+          <li>Porox ixtirosi</li>
+          <li>Kompas va ipak ishlab chiqarish</li>
+          <li>Buyuk Ipak yo‘li orqali savdo</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="timeline">
+      <h2 class="section-title">⏳ Tarixiy yo‘l (Timeline)</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>2600-yil m.a.</h3>
+          <p>Ind vodiysi sivilizatsiyasi (Harappa, Mohenjo-Daro)</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>1500-yil m.a.</h3>
+          <p>Vedalar davri va hinduizm shakllanishi</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>1046-yil m.a.</h3>
+          <p>Chjou sulolasi Xitoyda hokimiyatni egallaydi</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>322-yil m.a.</h3>
+          <p>Mauriya imperiyasi Hindistonda tashkil topadi</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>221-yil m.a.</h3>
+          <p>Qin sulolasi Buyuk Xitoy devorini boshlaydi</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section dark" id="quiz">
+      <h2 class="section-title">📝 Mini Test (Quiz)</h2>
+      <p class="section-desc">Bilimingizni tekshirib ko‘ring 😎</p>
+
+      <div class="quiz-box">
+        <h3 id="question">Savol yuklanmoqda...</h3>
+
+        <div class="answers">
+          <button class="ans-btn" onclick="checkAnswer(0)" id="a0"></button>
+          <button class="ans-btn" onclick="checkAnswer(1)" id="a1"></button>
+          <button class="ans-btn" onclick="checkAnswer(2)" id="a2"></button>
+          <button class="ans-btn" onclick="checkAnswer(3)" id="a3"></button>
+        </div>
+
+        <p id="quizResult"></p>
+        <button class="next-btn" onclick="nextQuestion()">Keyingi savol ➡</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 | Jahon Tarixi Sayti | Hindiston va Xitoy | Made by Student 🔥</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
